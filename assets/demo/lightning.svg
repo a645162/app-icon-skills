@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- 演示母版：蓝色渐变满幅底 + 白色闪电。等正式图形确定后替换本文件即可 -->
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <path
+    d="M 596 150 L 336 572 L 505 572 L 452 874 L 712 428 L 538 428 Z"
+    fill="#ffffff"
+    stroke="#ffffff"
+    stroke-width="14"
+    stroke-linejoin="round"/>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+</svg>
